@@ -43,7 +43,7 @@ const OurWork = ({ projects }: ChildProps) => {
   }, [seeMore]);
 
   return (
-    <section className="px-4 lg:px-[120px] flex flex-col gap-5 py-[16px]">
+    <section className="px-4 dark:bg-[#404040] bg-[#F0F5F3] lg:px-[120px] flex flex-col gap-5 py-[16px]">
       <div className="flex  flex-col">
         <h1 className="text-[20px] tracking-[-4%] font-semibold">OUR WORK</h1>
         <p className="text-[14px] w-[90%] text-body-text leading-[18.2px]">

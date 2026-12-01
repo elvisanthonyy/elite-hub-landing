@@ -1,6 +1,24 @@
 import WhatWeDoCard from "./WhatWeDoCard";
 
 const whatWeDoCards = [
+    {
+    title: "learning & development",
+    description:
+      "We build simple, fast, and scalable digital products that solve real-world problems.",
+    color: "#F9F9F9",
+    iconColor: "#669985",
+    textColor: "#373737",
+    iconUrl: "/icons/learning-development.svg",
+  },
+   {
+    title: "growth & opportunities",
+    description:
+      "We build simple, fast, and scalable digital products that solve real-world problems.",
+    color: "#669985",
+    iconColor: "#F9F9F9",
+    textColor: "#EFEFEF",
+    iconUrl: "/icons/growth-opportunities.svg",
+  },
   {
     title: "digital solutions",
     description:
@@ -10,24 +28,8 @@ const whatWeDoCards = [
     textColor: "#EFEFEF",
     iconUrl: "/icons/digital-solutions.svg",
   },
-  {
-    title: "learning & development",
-    description:
-      "We build simple, fast, and scalable digital products that solve real-world problems.",
-    color: "#F9F9F9",
-    iconColor: "#669985",
-    textColor: "#373737",
-    iconUrl: "/icons/learning-development.svg",
-  },
-  {
-    title: "growth & opportunities",
-    description:
-      "We build simple, fast, and scalable digital products that solve real-world problems.",
-    color: "#669985",
-    iconColor: "#F9F9F9",
-    textColor: "#EFEFEF",
-    iconUrl: "/icons/growth-opportunities.svg",
-  },
+
+ 
 ];
 
 const WhatWeDo = () => {

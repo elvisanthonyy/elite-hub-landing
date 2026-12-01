@@ -9,8 +9,8 @@ interface ChildProps {
 
 const ProjectComponent = ({ project }: ChildProps) => {
   return (
-    <div className="w-full bg-white flex flex-col gap-3 p-2 border rounded-[16px] min-h-[100px] dark:text-[#373737] border-[#d8d8d8]">
-      <div className="w-full overflow-hidden h-[180px] rounded-[8px]">
+    <div className="w-full bg-white flex flex-col gap-3 p-2 rounded-[32px] min-h-[100px] dark:text-[#373737] border-[#d8d8d8]">
+      <div className="w-full overflow-hidden h-[180px] rounded-[24px]">
         {project?.imageUrl && (
           <Image
             src={project?.imageUrl}

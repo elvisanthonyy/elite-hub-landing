@@ -44,8 +44,7 @@ const Nav = () => {
         </h1>
       </div>
 
-      {/* Button to toggle theme*/}
-      <ThemeButton />
+      
       <div
         className={`absolute md:sticky z-40 flex-col pt-[88px] bg-background md:bg-white/0 md:flex-row md:pt-0 top-0 left-0 h-[70dvh] md:h-fit w-full md:w-fit md:flex px-4 gap-8 items-end ${isMenuOpen ? "flex" : "hidden"}`}
       >
@@ -59,19 +58,23 @@ const Nav = () => {
           </a>
         ))}
       </div>
+      <div className="flex items-center gap-5">
+      {/* Button to toggle theme*/}
+      <ThemeButton />
       <div
         onClick={() => setIsMenuOpen(!isMenuOpen)}
         className="flex z-100 flex-col md:hidden gap-1 cursor-pointer"
       >
         <span
-          className={`w-6 transition-all duration-300 h-0.75 ${isMenuOpen ? "rotate-45 translate-y-2" : ""} bg-text rounded-2xl block dark:bg-[#d8d8d8]`}
+          className={`w-6 transition-all duration-300 h-0.5 ${isMenuOpen ? "rotate-45 translate-y-2" : ""} bg-text block dark:bg-[#d8d8d8]`}
         ></span>
         <span
-          className={`w-6 transition-all duration-300 h-0.75 ${isMenuOpen ? "opacity-0" : ""} bg-text rounded-2xl block dark:bg-[#d8d8d8]`}
+          className={`w-6 transition-all duration-300 h-0.5 ${isMenuOpen ? "opacity-0" : ""} bg-text block dark:bg-[#d8d8d8]`}
         ></span>
         <span
-          className={`w-6 transition-all duration-300 h-0.75 ${isMenuOpen ? "-rotate-45 -translate-y-2" : ""} bg-text rounded-2xl block dark:bg-[#d8d8d8]`}
+          className={`w-6 transition-all duration-300 h-0.5 ${isMenuOpen ? "-rotate-45 -translate-y-2" : ""} bg-text block dark:bg-[#d8d8d8]`}
         ></span>
+      </div>
       </div>
     </nav>
   );

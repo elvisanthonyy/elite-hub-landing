@@ -32,18 +32,17 @@ export default function ThemeToggle() {
       type="button"
       onClick={() => setTheme(isDark ? "light" : "dark")}
       aria-label={`Switch to ${isDark ? "light" : "dark"} mode`}
-      className={`h-[34px] transition-all duration-500 ease-in cursor-pointer z-100 flex bg-text gap-2 pr-[24px] items-center p-1 text-[14px] font-medium rounded-[32px]`}
+      className={`h-[34px] transition-all duration-500 ease-in cursor-pointer z-100 flex bg-[#F0F2F5] dark:bg-[#262626] gap-2 pr-[16px] items-center p-1 text-[14px] font-medium rounded-[32px]`}
     >
       <div
-        className={`h-[26px] flex bg-[#ffff] dark:bg-[#373737] items-center justify-center aspect-square rounded-full`}
+        className={`h-[26px] flex bg-text dark:bg-[#fff] items-center justify-center aspect-square rounded-full`}
       >
         <Icon
-          iconUrl={isDark ? "/icons/light-icon.svg" : "/icons/dark-icon.svg"}
+          iconUrl={isDark ? "/icons/dark-icon.svg" : "/icons/light-icon.svg"}
           size={16}
-          label="light icon"
         />
       </div>
-      <p className="text-background">{isDark ? "Light" : "Dark"}</p>
+      <p className="text-text">{isDark ? "Light" : "Dark"}</p>
     </button>
   );
 }

@@ -20,11 +20,11 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
   return (
     <div
       style={{ top: cardTop }}
-      className={`w-full bg-[#fff] dark:bg-[#414141] dark:border-background border border-[#d8d8d8] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center justify-center rounded-[32px] h-[207px]`}
+      className={`w-full bg-[#5D80A2] dark:bg-[#414141] dark:border-background border border-[#fff] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center justify-center rounded-[32px] h-[207px]`}
     >
       <div
         className="w-[45px] flex items-center justify-center aspect-square rounded-full"
-        style={{ backgroundColor: card?.iconColor }}
+        style={{ backgroundColor: "white" }}
       >
         <Icon size={24} iconUrl={card.iconUrl} label={card.title} />
         {/*  <Image
@@ -37,7 +37,7 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
       </div>
 
       <div className="flex flex-col gap-2">
-        <h2 className="text-[18px] text-foreground tracking-[-4%] font-semibold">
+        <h2 className="text-[18px] text-white tracking-[-4%] font-semibold">
           {card.title}
         </h2>
       </div>

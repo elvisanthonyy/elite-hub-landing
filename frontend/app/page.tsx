@@ -28,11 +28,12 @@ export default async function Home() {
         <WhatWeDo />
       </Show>
       <Show>
-        <OurWork projects={projects} />
-      </Show>
-      <Show>
         <JoinAsIntern />
       </Show>
+      <Show>
+        <OurWork projects={projects} />
+      </Show>
+      
       <Show>
         <WhyUs />
       </Show>

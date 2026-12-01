@@ -9,7 +9,7 @@ interface ChildProps {
 const Icon = ({ label, iconUrl, size }: ChildProps) => {
   return (
     <div>
-      <Image src={iconUrl} alt={label} height={size} width={size} />
+      <Image alt={label} src={iconUrl} alt={label} height={size} width={size} />
     </div>
   );
 };

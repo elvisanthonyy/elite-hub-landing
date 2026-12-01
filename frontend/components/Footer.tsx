@@ -12,12 +12,21 @@ interface ChildProps {
   socialLinks: SocialLink[];
 }
 
+const footerLinks = ["Home", "Register", "Work", "About Us"]
+
 const Footer = ({ socialLinks }: ChildProps) => {
   return (
-    <footer className="bg-[#262626] flex flex-col justify-between mt-20 w-full p-8 h-[300px]">
-      <h1 className="text-[20px] font-semibold text-[#CFCFCF]">Elite Hub</h1>
+    <footer className="bg-[#262626] gap-3 flex flex-col mt-20 w-full p-8 min-h-[300px]">
+      <h1 className="text-[24px] font-caacupe font-semibold text-[#CFCFCF]">Elite Hub</h1>
+      <div className="flex text-[14px] flex-col text-[#919191] gap-[6px]">
+        {footerLinks.map((link, index) => (
+          <Link key={index} href={`#${link}`}>
+            {link}
+          </Link>
+        ))}
+      </div>
       <section className="flex flex-col gap-4">
-        <h2 className="text-[16px] text-[#7A7A7A]">Stay connected</h2>
+        <h2 className="text-[16px] text-[#cfcfcf]">Stay connected</h2>
         <div className="flex gap-4">
           {socialLinks.map((link) => (
             <Link
@@ -30,6 +39,7 @@ const Footer = ({ socialLinks }: ChildProps) => {
           ))}
         </div>
       </section>
+      <p className="text-[#919191] text-[14px]">&copy; Elite Hub 2026. All rights reserved</p>
     </footer>
   );
 };
