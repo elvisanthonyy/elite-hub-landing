@@ -15,6 +15,10 @@ const Nav = () => {
       link: "/",
     },
     {
+      name: "Register",
+      link: "/",
+    },
+    {
       name: "Our Work",
       link: "/our-work",
     },
@@ -52,7 +56,7 @@ const Nav = () => {
           <a
             key={link.name}
             href={link.link}
-            className="text-[20px] font-bold dark:text-[#d8d8d8] hover:text-primary md:font-medium md:text-[16px] dark:hover:text-[#669985] font-medium"
+            className="text-[16px] font-bold dark:text-[#d8d8d8] hover:text-primary md:font-medium md:text-[16px] dark:hover:text-[#669985] font-medium"
           >
             {link.name.toUpperCase()}
           </a>
