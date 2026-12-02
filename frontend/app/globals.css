@@ -36,3 +36,47 @@
   --color-body-text: var(--body-text);
   --font-caacupe: var(--font-caacupe-one), sans-serif;
 }
+
+
+@keyframes imageAnimationFrames {
+  from {
+      transform: translateX(1000px)
+  }
+
+  to {
+      transform: translateX(0)
+  }
+}
+
+@keyframes imageAnimationFramesBall {
+  from {
+      transform: translateY(1000px)
+  }
+
+  to {
+      transform: translateY(0)
+  }
+}
+
+@keyframes imageAnimationFramesOpacity {
+  from {
+      opacity: 1;
+  }
+
+  to {
+      opacity: 0.8;
+  }
+}
+
+
+.imageAnimation {
+  animation: imageAnimationFrames 4s ease-in-out;
+}
+
+.imageAnimationBall {
+  animation: imageAnimationFramesBall 4s ease-in-out;
+}
+
+.imageAnimationOpacity {
+  animation: imageAnimationFramesOpacity 2s ease-in infinite;
+}

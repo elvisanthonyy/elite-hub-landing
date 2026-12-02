@@ -21,10 +21,10 @@ const Hero = () => {
           height={2000}
           width={2000}
           alt="Hero Image"
-          className="h-full md:-bottom-0 md:translate-x-[35%] md:h-auto md:absolute z-30 md:right-[50%] object-top object-cover"
+          className="h-full imageAnimation animate-pulse md:-bottom-0 md:translate-x-[35%] md:h-auto md:absolute z-30 md:right-[50%] object-top object-cover"
         />
        
-        <div className="w-full md:aspect-square md:bottom-0 -bottom-22 absolute md:h-full h-full justify-center flex">
+        <div className="w-full md:aspect-square imageAnimationBall md:bottom-0 -bottom-22 absolute md:h-full h-full justify-center flex">
           <div className="h-[110%] shrink-0 overflow-hidden relative aspect-square rounded-full bg-[#83AF9F]">
              <Image
           src={"/images/light-grain.png"}
