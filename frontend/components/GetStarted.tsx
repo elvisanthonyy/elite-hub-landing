@@ -3,13 +3,13 @@ import Image from "next/image"
 
 const GetStarted = () => {
   return (
-    <section className="px-4 lg:px-[120px] flex flex-col gap-5 py-[32px]">
-      <h1 className="text-[24px] tracking-[-4%] font-semibold">
+    <section className="flex flex-col py-[32px] gap-5">
+      <h1 className="text-[24px] lg:px-[120px] px-4 tracking-[-4%] font-semibold">
         Ready to Build Something Meaningful?
       </h1>
-          <div className="w-full">
+          <div className="w-full bg-[#F0F5F3]">
           <Image
-          src={"/images/register-illustration.png"}
+          src={"/images/get-started-illustration.png"}
           height={2000}
           width={2000}
           alt="Hero Image"
@@ -17,7 +17,7 @@ const GetStarted = () => {
         />
        
       </div>
-          <div className="text-[14px] font-medium flex flex-col gap-3 w-[90%] lg:w-[40%] text-body-text leading-[18.2px]">
+          <div className="text-[14px] lg:px-[120px] px-4 font-medium flex flex-col gap-3 w-[90%] lg:w-[40%] text-body-text leading-[18.2px]">
         <p>
        Technology creates possibilities. Let's turn those possibilities into real impact.
 
@@ -29,9 +29,11 @@ Whether you're looking for practical digital solutions or opportunities to learn
 Let's build the future together.
 </p>
       </div>
-      <button className="w-fit px-[32px] h-11 cursor-pointer text-white text-[16px] font-medium tracking-[-4%] bg-complementary rounded-[16px]">
+      <div className="lg:px-[120px] px-4 pt-5">
+      <button className="w-fit px-[32px] lg:px-[64px] py-[16px] cursor-pointer text-white text-[16px] font-medium tracking-[-4%] bg-complementary rounded-[16px]">
         Get Started
       </button>
+      </div>
     </section>
   );
 };

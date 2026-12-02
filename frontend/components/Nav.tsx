@@ -33,7 +33,7 @@ const Nav = () => {
   }, []);
   const isDark = resolvedTheme === "dark";
   return (
-    <nav className="bg-white z-100 fixed top-0 dark:bg-[#404040] border-b border-[#d8d8d8] dark:border-red-400/0 flex items-center justify-between px-4 lg:px-[120px] h-[64px] w-full">
+    <nav className="bg-white shadow-lg/5 z-100 fixed top-0 dark:bg-[#404040] border-[#d8d8d8] dark:border-red-400/0 flex items-center justify-between px-4 lg:px-[120px] h-[64px] w-full">
       <div className="flex z-100 items-center gap-3">
         {mounted && (
           <Icon
@@ -56,7 +56,7 @@ const Nav = () => {
           <a
             key={link.name}
             href={link.link}
-            className="text-[16px] font-bold dark:text-[#d8d8d8] hover:text-primary md:font-medium md:text-[16px] dark:hover:text-[#669985] font-medium"
+            className="text-[16px] transition-all ease-in duration-500 font-bold dark:text-[#d8d8d8] hover:scale-120 md:font-medium md:text-[16px] dark:hover:text-[#669985] font-medium"
           >
             {link.name.toUpperCase()}
           </a>

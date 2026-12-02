@@ -10,7 +10,7 @@ const JoinAsIntern = () => {
       </h1>
       <div className="w-full">
           <Image
-          src={"/images/register-illustration.png"}
+          src={"/images/register-illustrationn.png"}
           height={2000}
           width={2000}
           alt="Hero Image"
@@ -29,7 +29,7 @@ Learn how to build modern, responsive and interactive websites, starting with HT
 With practical lessons, guided tutorials and hands-on projects, you'll develop the skills and confidence to turn your ideas into functional web applications.
 </p>
       </div>
-      <Link className="px-[32px] w-fit py-[8px] rounded-[16px] bg-complementary text-white flex items-center justify-center" href="/">Register Now</Link>
+      <Link className="px-[32px] hover lg:px-[64px] w-fit py-[16px] rounded-[16px] text-[16px] transition-all ease-in duration-300 hover:opacity-80 font-medium bg-complementary text-white flex items-center justify-center" href="/">Register Now</Link>
     </section>
   );
 };

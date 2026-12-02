@@ -16,11 +16,11 @@ const footerLinks = ["Home", "Register", "Work", "About Us"]
 
 const Footer = ({ socialLinks }: ChildProps) => {
   return (
-    <footer className="bg-[#262626] gap-3 flex flex-col mt-20 w-full p-8 min-h-[300px]">
+    <footer className="bg-[#262626] lg:px-[128px] gap-3 flex flex-col mt-20 w-full p-8 min-h-[300px]">
       <h1 className="text-[24px] font-caacupe font-semibold text-[#CFCFCF]">Elite Hub</h1>
       <div className="flex text-[14px] flex-col text-[#919191] gap-[6px]">
         {footerLinks.map((link, index) => (
-          <Link key={index} href={`#${link}`}>
+          <Link key={index} href={`#${link}`} target="_blank">
             {link}
           </Link>
         ))}
@@ -33,6 +33,7 @@ const Footer = ({ socialLinks }: ChildProps) => {
               className="bg-[#4D4D4D] h-[36px] aspect-square flex items-center justify-center rounded-[16px]"
               key={link.id.toString()}
               href={link.link}
+              target="_blank"
             >
               <Icon size={20} iconUrl={link.iconUrl} label="label" />
             </Link>
