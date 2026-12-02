@@ -38,6 +38,7 @@ export default function ThemeToggle() {
         className={`h-[26px] flex bg-text dark:bg-[#fff] items-center justify-center aspect-square rounded-full`}
       >
         <Icon
+          label="icon"
           iconUrl={isDark ? "/icons/dark-icon.svg" : "/icons/light-icon.svg"}
           size={16}
         />
