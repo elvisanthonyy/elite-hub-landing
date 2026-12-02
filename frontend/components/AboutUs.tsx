@@ -2,12 +2,12 @@ import React from "react";
 
 const AboutUs = () => {
   return (
-    <section className="px-4 lg:px-[120px] flex flex-col bg-[#5D80A2] gap-5 py-[32px]">
+    <section id="about-us" className="px-4 lg:px-[120px] flex flex-col bg-[#5D80A2] gap-5 py-[32px] lg:py-[64px]">
       {/*<h1 className="text-[20px] text-[#f3f3f3] tracking-[-4%] font-semibold">
         ABOUT US
       </h1>*/}
 
-       <div className="text-[14px] font-medium flex flex-col gap-3 w-full text-[#EDEDEC] leading-[18.2px]">
+       <div className="text-[14px] lg:w-[50%] lg:text-[16px] font-medium flex flex-col gap-3 lg:gap-5 w-full text-[#EDEDEC] leading-[18.2px]">
         <p>
 Learn. Build. Grow.
 

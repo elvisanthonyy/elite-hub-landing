@@ -3,7 +3,7 @@ import Image from "next/image";
 
 const Hero = () => {
   return (
-    <section className="w-full flex md:flex-row md:justify-start lg:px-[120px] items-center justify-end relative h-[calc(100dvh-54px)] flex-col bg-[url('/images/strokes-dark.png')] md:gap-[64px] lg:bg-[url('/images/strokes-desktop-dark.png')] md:justify-center lg:dark:bg-[url('/images/strokes-desktop-light.png')] dark:bg-[url('/images/strokes-light.png')] bg-cover bg-bottom">
+    <section className="w-full flex md:flex-row md:justify-start lg:px-[120px] items-center justify-end relative h-[calc(100dvh-54px)] flex-col bg-[url('/images/strokes-dark.png')] md:gap-[64px] lg:bg-[url('/images/strokes-desktop-dark.png')] md:justify-center bg-cover bg-bottom">
       <div className="w-full md:w-[50%] text-[#fff] flex flex-col justify-center lg:items-start [-2%] px-5 lg:px-0">
         <div className="flex h-[90px] leading-[52px] md:leading-[100px] flex-col justify-center text-text text-[52px] md:text-[140px]">
           <h1 className="font-caacupe">
