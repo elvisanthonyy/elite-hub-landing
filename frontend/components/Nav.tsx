@@ -33,7 +33,7 @@ const Nav = () => {
   }, []);
   const isDark = resolvedTheme === "dark";
   return (
-    <nav className="bg-white shadow-lg/2 z-100 md:gap-[128px] fixed top-0 dark:bg-[#404040] border-[#d8d8d8] dark:border-red-400/0 flex items-center justify-between px-4 lg:px-[120px] h-[64px] w-full">
+    <nav className="bg-white shadow-lg/2 z-100 fixed top-0 dark:bg-[#404040] border-[#d8d8d8] dark:border-red-400/0 flex items-center justify-between px-4 lg:px-[120px] h-[64px] w-full">
       <div className="flex z-100 items-center gap-3">
         {mounted && (
           <Icon
@@ -50,7 +50,7 @@ const Nav = () => {
 
       
       <div
-        className={`absolute md:sticky z-40 flex-col pt-[130px] bg-[#404040] md:bg-white/0 md:flex-row md:pt-0 top-0 left-0 h-[70dvh] md:h-fit w-full md:w-fit md:flex px-4 gap-8 items-end ${isMenuOpen ? "flex" : "hidden"}`}
+        className={`absolute md:sticky z-40 flex-col pt-[130px] bg-[#FFF] dark:bg-[#404040] md:bg-white/0 md:flex-row md:pt-0 top-0 left-0 h-[70dvh] md:h-fit w-full md:w-fit md:flex px-8 gap-8 items-end ${isMenuOpen ? "flex" : "hidden"}`}
       >
         {navLinks.map((link) => (
           <a

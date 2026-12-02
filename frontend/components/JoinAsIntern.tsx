@@ -24,7 +24,7 @@ const JoinAsIntern = () => {
         <h1 className="text-[20px] hidden lg:flex tracking-[-4%] font-bold">
         LEARN WE DEVELOPMENT
       </h1>
-      <div className="text-[14px] border-t-2 lg:border-0 border-[#d8d8d8] pt-4 lg:text-[16px] font-medium flex flex-col gap-3 w-[90%] lg:w-[60%] text-body-text leading-[18.2px]">
+      <div className="text-[14px] border-t-1 lg:border-0 border-[#d8d8d8] pt-4 lg:text-[16px] font-medium flex flex-col gap-3 w-[90%] lg:w-[60%] text-body-text leading-[18.2px]">
         <p>
         Take your first step into tech with our four-month Web Development Programme. 
         </p>
