@@ -20,8 +20,8 @@ const Hero = () => {
           src={"/images/hero-imagee.png"}
           height={2000}
           width={2000}
-          alt="Hero Image"
           draggable={false} 
+          alt="Hero Image"
           className="h-full imageAnimation animate-pulse md:-bottom-0 md:translate-x-[35%] md:h-auto md:absolute z-30 md:right-[50%] object-top object-contain"
         />
        
@@ -33,7 +33,6 @@ const Hero = () => {
           width={2000}
           draggable={false} 
           alt="Hero Image"
-          draggable={false}
           className="h-[200%] opacity-20 top-0 absolute object-top object-cover"
         />
           </div>

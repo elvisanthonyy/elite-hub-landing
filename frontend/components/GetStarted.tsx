@@ -1,8 +1,11 @@
+"use client"
 import React from "react";
 import Image from "next/image"
 import Link from "next/link"
+import {useState} from "react"
 
 const GetStarted = () => {
+  const [clicked, setClicked] = useState(false)
   return (
     <section id="contact-us" className="flex md:px-10 flex-col gap-6 lg:px-[128px] md:items-center py-[32px] md:flex-row md:px-4 lg:gap-[128px]">
         <div className="flex flex-col gap-6">
@@ -38,7 +41,7 @@ Let's build the future together.
 </p>
       </div>
       <div className="md:px-0 px-4 pt-5">
-      <a href={`mailto:info.elitehubglobal@gmail.com?subject=${encodeURIComponent("Website Development Inquiry")}&body=${encodeURIComponent("Hello, I would like to")}`} target="_target" className="w-fit transition-all ease-in duration-300 hover:opacity-80 px-[64px] lg:px-[72px] py-[12px] cursor-pointer text-white text-[16px] font-medium tracking-[-4%] bg-complementary rounded-[16px]">
+      <a href={`mailto:info.elitehubglobal@gmail.com?subject=${encodeURIComponent("Website Development Inquiry")}&body=${encodeURIComponent("Hello, I would like to")}`} target="_target" className={`w-fit transition-all ease-in duration-300 hover:opacity-80 px-[64px] lg:px-[72px] py-[12px] cursor-pointer ${clicked ? "opacity-50" : "opacity-100"} text-white text-[16px] font-medium tracking-[-4%] bg-complementary rounded-[16px]`}>
         Contact Us
       </a>
       </div>
