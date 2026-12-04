@@ -34,7 +34,7 @@ const WhatWeDoCard = ({ card, index }: ChildProps) => {
       } else if (top <= 96 + 32)  {
         setIsReached("half");
       } else {
-        setIsReached(false);
+        setIsReached("none");
       }
     };
 
