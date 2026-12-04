@@ -20,7 +20,7 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
 
   const cardTop = 32 * (index + 1) + 64;
   const elementRef = useRef<HTMLDivElement>(null);
-  const [isReached, setIsReached] = useState("none");
+  const [isReached, setIsReached] = useState(100);
 
     
   useEffect(() => {

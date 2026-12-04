@@ -19,7 +19,7 @@ interface ChildProps {
 
 const WhatWeDoCard = ({ card, index }: ChildProps) => {
   const elementRef = useRef<HTMLDivElement>(null);
-  const [isReached, setIsReached] = useState("none");
+  const [isReached, setIsReached] = useState(100);
   const [okay, setOkay] = useState(0)
 
   useEffect(() => {
