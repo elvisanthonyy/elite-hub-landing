@@ -18,7 +18,7 @@ export default function ThemeToggle() {
       <button
         type="button"
         aria-label="Change color theme"
-        className="h-[34px] transition-all duration-500 ease-in cursor-pointer z-100 flex text-white bg-text gap-2 items-center p-1 text-[14px] font-medium rounded-[32px]"
+        className="h-[34px] px-4 transition-all duration-500 ease-in cursor-pointer z-100 flex text-white bg-text gap-2 items-center p-1 text-[14px] font-medium rounded-[32px]"
       >
         Theme
       </button>

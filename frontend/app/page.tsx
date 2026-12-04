@@ -21,19 +21,20 @@ export default async function Home() {
     <div className="flex pt-16 flex-col flex-1">
       <Nav />
       <Hero />
-      
+      <Show>
         <AboutUs />
-   
+      </Show>
       <Show>
         <WhatWeDo />
       </Show>
       <Show>
         <JoinAsIntern />
       </Show>
-      <Show>
+      {/* <Show>
         <OurWork projects={projects} />
       </Show>
-      
+      */}
+     
       <Show>
         <WhyUs />
       </Show>

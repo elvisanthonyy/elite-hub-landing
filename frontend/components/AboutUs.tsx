@@ -2,7 +2,7 @@ import React from "react";
 
 const AboutUs = () => {
   return (
-    <section id="about-us" className="px-4 lg:px-[120px] flex flex-col bg-[#5D80A2] gap-5 py-[32px] lg:py-[64px]">
+    <section id="about-us" className="px-4 md:px-10 lg:px-[120px] flex flex-col bg-[#7D99B5] gap-5 py-[32px] lg:py-[64px]  md:min-h-[30dvh]">
       {/*<h1 className="text-[20px] text-[#f3f3f3] tracking-[-4%] font-semibold">
         ABOUT US
       </h1>*/}

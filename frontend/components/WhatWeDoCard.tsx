@@ -21,7 +21,7 @@ const WhatWeDoCard = ({ card, index }: ChildProps) => {
   return (
     <div
       style={{ backgroundColor: card?.color, top: cardTop }}
-      className={`w-full flex flex-col md:top-0 md:static gap-[32px] ${card.title === "learning & development" ? "border-3 border-[#d8d8d8]" : ""} border-background border-3 p-3 sticky rounded-[32px] h-[207px]`}
+      className={`w-full shadow-xl/3 flex flex-col md:top-0 md:static gap-[32px] ${card.title === "learning & development" ? "border-3 border-[#d8d8d8]" : ""} border-background border-3 p-3 sticky rounded-[32px] h-[207px]`}
     >
       <div
         className="w-[45px] flex aspect-square rounded-full"
@@ -32,7 +32,9 @@ const WhatWeDoCard = ({ card, index }: ChildProps) => {
           width={24}
           src={card?.iconUrl}
           alt="icon"
+          draggable={false} 
           className="m-auto"
+
         />
       </div>
 

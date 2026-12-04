@@ -34,7 +34,7 @@ const whatWeDoCards = [
 
 const WhatWeDo = () => {
   return (
-    <section className="px-4 lg:px-[120px] flex flex-col gap-5 py-[32px]">
+    <section className="px-4 md:px-10 lg:px-[120px] flex flex-col gap-5 py-[32px]">
       <h1 className="text-[20px] tracking-[-4%] font-bold">
         WHAT DO WE DO?
       </h1>

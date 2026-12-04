@@ -18,10 +18,14 @@ const Nav = () => {
       name: "Register",
       link: "/#register",
     },
-    {
+      {
+      name: "Contact Us",
+      link: "/#contact-us",
+    },
+    /*{
       name: "Our Work",
       link: "/#work",
-    },
+    },*/
     {
       name: "About Us",
       link: "/#about-us",
@@ -33,7 +37,7 @@ const Nav = () => {
   }, []);
   const isDark = resolvedTheme === "dark";
   return (
-    <nav className="bg-white shadow-lg/2 z-100 fixed top-0 dark:bg-[#404040] border-[#d8d8d8] dark:border-red-400/0 flex items-center justify-between px-4 lg:px-[120px] h-[64px] w-full">
+    <nav className="bg-white imageAnimationOpacity shadow-lg/2 z-100 fixed top-0 dark:bg-[#404040] border-[#d8d8d8] dark:border-red-400/0 flex items-center justify-between px-4 md:px-10 lg:px-[120px] h-[64px] w-full">
       <div className="flex z-100 items-center gap-3">
         {mounted && (
           <Icon
@@ -54,6 +58,7 @@ const Nav = () => {
       >
         {navLinks.map((link) => (
           <a
+           onClick={() => setIsMenuOpen(false)}
             key={link.name}
             href={link.link}
             className="text-[24px] transition-all ease-in-out duration-500 font-bold dark:text-[#d8d8d8] hover:scale-110 hover:font-medium md:font-normal md:text-[16px]"

@@ -4,27 +4,28 @@ import Link from "next/link"
 
 const GetStarted = () => {
   return (
-    <section className="flex flex-col gap-6 lg:px-[128px] lg:items-center py-[32px] lg:flex-row lg:gap-[128px]">
+    <section id="contact-us" className="flex md:px-10 flex-col gap-6 lg:px-[128px] md:items-center py-[32px] md:flex-row md:px-4 lg:gap-[128px]">
         <div className="flex flex-col gap-6">
-      <h1 className="text-[20px] lg:hidden lg:px-0 leading-[calc(20px*1.3)] px-4 tracking-[-4%] font-bold">
-        READTY TO BUILD SOMETHING MEANINGFUL?
+      <h1 className="text-[20px] md:hidden md:px-0 leading-[calc(20px*1.3)] px-4 tracking-[-4%] font-bold">
+        READY TO BUILD SOMETHING MEANINGFUL?
       </h1>
-          <div className="w-full lg:w-fit py-2 lg:py-0 lg:bg-white/0 bg-[#F0F5F3]">
+          <div className="w-full md:bg-red-400/0 shrink-0 md:w-fit py-2 lg:py-0  bg-[#F0F5F3]">
           <Image
           src={"/images/get-started-illustration.png"}
           height={2000}
           width={2000}
+          draggable={false} 
           alt="Hero Image"
-          className="h-full lg:h-[437px] lg:w-full z-30 object-top object-cover"
+          className="h-full shrink-0 md:w-[500px] lg:w-[637px] z-30 object-top"
         />
        
       </div>
       </div>
-       <div className="flex flex-col gap-6">
-        <h1 className="text-[24px] lg:block hidden lg:px-0 px-4 tracking-[-4%] font-bold">
+       <div className="flex flex-col gap-6 md:w-[70%]">
+        <h1 className="text-[24px] md:block hidden md:px-0 px-4 tracking-[-4%] font-bold">
         Ready to Build Something Meaningful?
       </h1>
-          <div className="text-[14px] lg:text-[16px] lg:px-0 px-4 font-medium flex flex-col gap-3 w-[90%] lg:w-[70%] text-body-text leading-[18.2px]">
+          <div className="text-[14px] md:text-[16px] md:px-0 px-4 font-medium flex flex-col gap-3 w-full text-body-text leading-[18.2px]">
         <p>
        Technology creates possibilities. Let's turn those possibilities into real impact.
 
@@ -36,10 +37,10 @@ Whether you're looking for practical digital solutions or opportunities to learn
 Let's build the future together.
 </p>
       </div>
-      <div className="lg:px-0 px-4 pt-5">
-      <Link href="https://forms.gle/ZDRLFgbtcfrXy9kL8" target="_target" className="w-fit transition-all ease-in duration-300 hover:opacity-80 px-[64px] lg:px-[72px] py-[12px] cursor-pointer text-white text-[16px] font-medium tracking-[-4%] bg-complementary rounded-[16px]">
-        Get Started
-      </Link>
+      <div className="md:px-0 px-4 pt-5">
+      <a href={`mailto:info.elitehubglobal@gmail.com?subject=${encodeURIComponent("Website Development Inquiry")}&body=${encodeURIComponent("Hello, I would like to")}`} target="_target" className="w-fit transition-all ease-in duration-300 hover:opacity-80 px-[64px] lg:px-[72px] py-[12px] cursor-pointer text-white text-[16px] font-medium tracking-[-4%] bg-complementary rounded-[16px]">
+        Contact Us
+      </a>
       </div>
       </div>
     </section>

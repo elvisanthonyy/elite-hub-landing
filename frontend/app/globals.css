@@ -60,11 +60,21 @@
 
 @keyframes imageAnimationFramesOpacity {
   from {
-      opacity: 1;
+      opacity: 0;
   }
 
   to {
-      opacity: 0.8;
+      opacity: 1;
+  }
+}
+
+@keyframes imageAnimationFramesWelcome {
+  from {
+      transform: translateY(-1000px)
+  }
+
+  to {
+      transform: translateY(0)
   }
 }
 
@@ -72,11 +82,14 @@
 .imageAnimation {
   animation: imageAnimationFrames 4s ease-in-out;
 }
+.imageAnimationWelcome {
+  animation: imageAnimationFramesWelcome 2s ease-in-out;
+}
 
 .imageAnimationBall {
-  animation: imageAnimationFramesBall 4s ease-in-out;
+  animation: imageAnimationFramesBall 3s ease-in-out;
 }
 
 .imageAnimationOpacity {
-  animation: imageAnimationFramesOpacity 2s ease-in infinite;
+  animation: imageAnimationFramesOpacity 2s ease-in;
 }
