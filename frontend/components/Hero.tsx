@@ -5,10 +5,10 @@ const Hero = () => {
   return (
     <section className="w-full overflow-hidden flex md:flex-row lg:px-[120px] items-center justify-end relative xl:h-[calc(100dvh-54px)]  md:h-[calc(70dvh-54px)] md:px-10 h-[calc(100dvh-54px)] flex-col bg-[url('/images/strokes-dark.png')] md:gap-[32px] lg:gap-[64px] md:bg-[url('/images/strokes-desktop-dark.png')] md:justify-start bg-cover bg-bottom">
       <div className="w-full md:order-2 imageAnimationWelcome md:w-fit text-[#fff] flex flex-col justify-center md:text-end lg:items-start [-2%] md:px-0 px-5 lg:px-0">
-        <div className="flex h-[90px] md:leading-[80px] leading-[52px] xl:leading-[100px] flex-col justify-center text-text text-[52px] md:text-[80px] lg:text-[80px] xl:text-[90px]">
+        <div className="flex h-[90px] md:leading-[80px] leading-[60px] xl:leading-[100px] flex-col justify-center text-text text-[68px] md:text-[80px] lg:text-[80px] xl:text-[90px]">
           <h1 className="font-caacupe">
             WELCOME TO<br />
-            <span className="text-[64px] md:text-[80px] lg:text-[90px] xl:text-[115px] h-fit text-primary dark:text-[#669985] font-caacupe">
+            <span className="text-[66px] md:text-[80px] lg:text-[90px] xl:text-[115px] h-fit text-primary dark:text-[#669985] font-caacupe">
               ELITE HUB
             </span>
           </h1>

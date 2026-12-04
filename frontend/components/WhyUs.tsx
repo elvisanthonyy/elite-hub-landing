@@ -34,7 +34,7 @@ const whyUsCards = [
 const WhyUs = () => {
   return (
     <section className="px-4 md:px-10 lg:px-[120px] border-t border-[#d8d8d8] dark:border-[#414141] flex flex-col gap-5 py-[16px]">
-      <h1 className="text-[20px] tracking-[-4%] font-bold">
+      <h1 className="text-[24px] w-85 tracking-[-4%] font-bold">
         WHY ELITE HUB?
       </h1>
     <div className="w-full md:flex-row md:grid md:grid-cols-2 flex flex-col gap-3">

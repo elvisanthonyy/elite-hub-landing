@@ -9,7 +9,7 @@ const GetStarted = () => {
   return (
     <section id="contact-us" className="flex md:px-10 flex-col gap-6 lg:px-[128px] md:items-center py-[32px] md:flex-row md:px-4 lg:gap-[128px]">
         <div className="flex flex-col gap-6">
-      <h1 className="text-[20px] md:hidden md:px-0 leading-[calc(20px*1.3)] px-4 tracking-[-4%] font-bold">
+      <h1 className="text-[24px] w-85 md:hidden md:px-0 leading-[calc(20px*1.3)] px-4 tracking-[-4%] font-bold">
         READY TO BUILD SOMETHING MEANINGFUL?
       </h1>
           <div className="w-full md:bg-red-400/0 shrink-0 md:w-fit py-2 lg:py-0  bg-[#F0F5F3]">
