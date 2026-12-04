@@ -1,6 +1,8 @@
+"use client"
 import React from "react";
 import Image from "next/image";
 import Icon from "./Icon";
+import {useState, useEffect, useRef} from "react"
 
 interface WhatWeDoCardProps {
   title: string;
@@ -17,15 +19,43 @@ interface ChildProps {
 const WhyUsCard = ({ card, index }: ChildProps) => {
   console.log(`${index} ${card.title}`);
   const cardTop = 32 * (index + 1) + 64;
+  const elementRef = useRef<HTMLDivElement>(null);
+  const [isReached, setIsReached] = useState("none");
+  const [okay, setOkay] = useState(0)
+    
+  useEffect(() => {
+    const handleScroll = () => {
+      if (!elementRef.current) return;
+
+      const top = elementRef.current.getBoundingClientRect().top;
+
+      if (top <= 96) {
+        setIsReached("full");
+        setOkay(top)
+      } else if (top <= 96 + 32)  {
+        setIsReached("half");
+      } else {
+        setIsReached(false);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   return (
     <div
       style={{ top: cardTop }}
-      className={`w-full bg-[#7D99B5] shadow-[0px_0px_20px_2px_rgba(0,0,0,0.08)] dark:bg-[#414141] dark:border-background border-[#fff] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center justify-center rounded-[36px] h-[207px]`}
-    >
+      className={` bg-[#7D99B5] shadow-[0px_0px_20px_8px_rgba(0,0,0,0.05)] dark:bg-[#414141] ${isReached === "full" && index < 3 && "w-[93%]"} ${isReached === "half" && index < 3 && "w-[95%]"} dark:border-background border-[#fff] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center justify-center rounded-[36px] h-[207px]`}
+    >{isReached}
       <div
         className="w-[45px] flex items-center justify-center aspect-square rounded-full"
         style={{ backgroundColor: "white" }}
       >
+        
         <Icon size={24} iconUrl={card.iconUrl} label={card.title} />
         {/*  <Image
           height={24}

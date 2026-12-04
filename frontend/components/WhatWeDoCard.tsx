@@ -1,5 +1,7 @@
+"use client"
 import React from "react";
 import Image from "next/image";
+import {useState, useEffect, useRef} from "react"
 
 interface WhatWeDoCardProps {
   title: string;
@@ -16,12 +18,39 @@ interface ChildProps {
 }
 
 const WhatWeDoCard = ({ card, index }: ChildProps) => {
-  console.log(`${index} ${card.title}`);
+  const elementRef = useRef<HTMLDivElement>(null);
+  const [isReached, setIsReached] = useState("none");
+  const [okay, setOkay] = useState(0)
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (!elementRef.current) return;
+
+      const top = elementRef.current.getBoundingClientRect().top;
+
+      if (top <= 96) {
+        setIsReached("full");
+        setOkay(top)
+      } else if (top <= 96 + 32)  {
+        setIsReached("half");
+      } else {
+        setIsReached(false);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   const cardTop = 32 * (index + 1) + 64;
   return (
     <div
       style={{ backgroundColor: card?.color, top: cardTop }}
-      className={`w-full shadow-[0px_0px_20px_2px_rgba(0,0,0,0.08)] flex flex-col md:top-0 md:static gap-[32px] ${card.title === "learning & development" ? "borde border-[#d8d8d8]" : ""} border-background p-3 sticky rounded-[32px] h-[207px]`}
+      ref={elementRef}
+      className={`shadow-[0px_0px_20px_8px_rgba(0,0,0,0.05)] mx-auto flex flex-col md:top-0 md:static transition-all ease-in-out duration-1000 ${isReached === "full" && index < 2 && "w-[93%]"} ${isReached === "half" && index < 2 && "w-[95%]"} gap-[32px] ${card.title === "learning & development" ? "borde border-[#d8d8d8]" : ""} border-background p-3 sticky md:w-full rounded-[32px] h-[207px]`}
     >
       <div
         className="w-[45px] flex aspect-square rounded-full"
