@@ -26,7 +26,7 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
         className="w-[45px] flex items-center justify-center aspect-square rounded-full"
         style={{ backgroundColor: "white" }}
       >
-        <Icon size={24} iconUrl={card.iconUrl} label={card.title} draggable={false}  />
+        <Icon size={24} iconUrl={card.iconUrl} label={card.title} />
         {/*  <Image
           height={24}
           width={24}
