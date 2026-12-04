@@ -29,12 +29,12 @@ const WhatWeDoCard = ({ card, index }: ChildProps) => {
       const top = elementRef.current.getBoundingClientRect().top;
 
       if (top <= 96) {
-        setIsReached("full");
+        setIsReached(90);
         setOkay(top)
       } else if (top <= 96 + 32)  {
-        setIsReached("half");
+        setIsReached(95);
       } else {
-        setIsReached("none");
+        setIsReached(100);
       }
     };
 
@@ -48,9 +48,9 @@ const WhatWeDoCard = ({ card, index }: ChildProps) => {
   const cardTop = 32 * (index + 1) + 64;
   return (
     <div
-      style={{ backgroundColor: card?.color, top: cardTop }}
+      style={{ backgroundColor: card?.color, top: cardTop, width: index < 2 ? `${isReached}%` : "100%"}}
       ref={elementRef}
-      className={`shadow-[0px_0px_20px_8px_rgba(0,0,0,0.05)] mx-auto flex flex-col md:top-0 md:static transition-all ease-in-out duration-1000 ${isReached === "full" && index < 2 && "w-[93%]"} ${isReached === "half" && index < 2 && "w-[95%]"} gap-[32px] ${card.title === "learning & development" ? "borde border-[#d8d8d8]" : ""} border-background p-3 sticky md:w-full rounded-[32px] h-[207px]`}
+      className={`shadow-[0px_0px_20px_8px_rgba(219,222,229,0.1)] mx-auto flex flex-col md:top-0 md:static transition-all ease-in-out duration-1000 gap-[32px] ${card.title === "learning & development" ? "borde border-[#d8d8d8]" : ""} border-background p-3 sticky md:w-full rounded-[32px] h-[207px]`}
     >
       <div
         className="w-[45px] flex aspect-square rounded-full"

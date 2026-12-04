@@ -5,7 +5,7 @@ const whatWeDoCards = [
     title: "learning & development",
     description:
       "We build simple, fast, and scalable digital products that solve real-world problems.",
-    color: "#F9F9F9",
+    color: "#f2f4d6",
     iconColor: "#669985",
     textColor: "#373737",
     iconUrl: "/icons/learning-development.svg",
@@ -38,7 +38,7 @@ const WhatWeDo = () => {
       <h1 className="text-[24px] w-85 tracking-[-4%] font-bold">
         WHAT DO WE DO?
       </h1>
-      <div className="w-full md:flex-row flex flex-col gap-3">
+      <div className="w-full md:flex-row flex flex-col gap-5">
         {whatWeDoCards.map((card, index) => (
           <WhatWeDoCard index={index} card={card} key={index} />
         ))}

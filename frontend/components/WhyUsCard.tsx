@@ -17,11 +17,11 @@ interface ChildProps {
   index: number;
 }
 const WhyUsCard = ({ card, index }: ChildProps) => {
-  console.log(`${index} ${card.title}`);
+
   const cardTop = 32 * (index + 1) + 64;
   const elementRef = useRef<HTMLDivElement>(null);
   const [isReached, setIsReached] = useState("none");
-  const [okay, setOkay] = useState(0)
+
     
   useEffect(() => {
     const handleScroll = () => {
@@ -30,14 +30,13 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
       const top = elementRef.current.getBoundingClientRect().top;
 
       if (top <= 96) {
-        setIsReached("full");
-        setOkay(top)
+        setIsReached(85);
       } else if (top <= 96 + 32)  {
-        setIsReached("half");
+        setIsReached(90);
       } else if (top <= 96 + 64)  {
-        setIsReached("quarter");
+        setIsReached(95);
       } else {
-        setIsReached("none");
+        setIsReached(100);
       }
     };
 
@@ -50,10 +49,10 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
 
   return (
     <div
-      style={{ top: cardTop }}
+      style={{ top: cardTop, width: index < 3 ? `${isReached}%` : "100%"}}
       ref={elementRef}
-      className={`bg-[#7D99B5] mx-auto shadow-[0px_0px_20px_8px_rgba(0,0,0,0.05)] dark:bg-[#414141] ${isReached === "full" && index < 3 && "w-[90%]"} ${isReached === "half" && index < 3 && "w-[93%]"} ${isReached === "quarter" && index < 3 && "w-[95%]"} dark:border-background border-[#fff] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center md:w-full justify-center rounded-[36px] h-[207px]`}
-    >{isReached}
+      className={`bg-[#7D99B5] md:w-full mx-auto shadow-[0px_0px_20px_8px_rgba(219,222,229,0.1)] mx-auto dark:bg-[#414141] dark:border-background border-[#fff] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center md:w-full justify-center rounded-[36px] h-[207px]`}
+    >
       <div
         className="w-[45px] flex items-center justify-center aspect-square rounded-full"
         style={{ backgroundColor: "white" }}
