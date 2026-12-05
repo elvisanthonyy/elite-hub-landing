@@ -30,6 +30,7 @@ const Footer = ({ socialLinks }: ChildProps) => {
       <div className="gap-3 lg:h-full justify-between flex flex-col">
       <section className="flex flex-col gap-4">
         <h2 className="text-[16px] font-semibold text-white">Stay connected</h2>
+        <p className="text-[#919191] dark:text-[#dedede] text-[14px]">info.elitehubglobal@gmail.com</p>
         <div className="flex gap-4">
           {socialLinks.map((link) => (
             <Link

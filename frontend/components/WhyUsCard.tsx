@@ -21,6 +21,7 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
   const cardTop = 32 * (index + 1) + 64;
   const elementRef = useRef<HTMLDivElement>(null);
   const [isReached, setIsReached] = useState(100);
+ 
 
     
   useEffect(() => {
@@ -51,7 +52,7 @@ const WhyUsCard = ({ card, index }: ChildProps) => {
     <div
       style={{ top: cardTop, width: index < 3 ? `${isReached}%` : "100%"}}
       ref={elementRef}
-      className={`bg-[#7D99B5] md:w-full mx-auto shadow-[0px_0px_20px_8px_rgba(219,222,229,0.1)] mx-auto dark:bg-[#414141] dark:border-background border-[#fff] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center md:w-full justify-center rounded-[36px] h-[207px]`}
+      className={`bg-[#7D99B5] md:!w-full mx-auto shadow-[0px_0px_20px_8px_rgba(219,222,229,0.1)] mx-auto dark:bg-[#414141] transition-all ease-in-out duration-1000 dark:border-background border-[#fff] flex md:top-0 md:static gap-5 p-3 sticky md:flex-col items-center justify-center rounded-[36px] h-[207px]`}
     >
       <div
         className="w-[45px] flex items-center justify-center aspect-square rounded-full"
