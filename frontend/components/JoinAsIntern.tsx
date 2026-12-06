@@ -11,7 +11,7 @@ const JoinAsIntern = () => {
     <section id="register" className="px-4 md:px-10 md:flex-row lg:items-center lg:relative bg-[#F0F5F3] dark:bg-[#404040] flex lg:px-[120px] gap-6 flex-col lg:gap-[128px] py-[32px]">
       <div className="flex flex-col gap-6">
       <h1 className="text-[24px] leading-[calc(20px*1.3)] max-w-85 md:hidden tracking-[-4%] font-bold">
-        REGISTER FOR OUR WEB DEVELOPMENT
+        REGISTER FOR OUR WEB DEVELOPMENT CLASS
       </h1>
       <div className="w-full ">
           <Image
