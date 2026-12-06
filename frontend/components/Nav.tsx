@@ -19,8 +19,8 @@ const Nav = () => {
       link: "/#register",
     },
       {
-      name: "Contact Us",
-      link: "/#contact-us",
+      name: "Hire Us",
+      link: "/#hire-us",
     },
     /*{
       name: "Our Work",
