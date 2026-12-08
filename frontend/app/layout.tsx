@@ -15,7 +15,7 @@ const caacupeOne = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Elite Hub - Build peo",
+  title: "Elite Hub - Growing people. Building products.",
   description:
     "   At Elite Hub, we believe technology should be simple, accessible, and empowering. We build practical, scalable digital products that solve real-world problems while creating opportunities for people to learn, build, and grow in the digital industry.",
 };
